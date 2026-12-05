@@ -35,11 +35,11 @@ export const projects: Project[] = [
     repo: gh('Social-Media-App'),
   },
   {
-    title: 'Notification Facade',
+    title: 'Face Recognition + Hand Tracking',
     blurb:
-      'A notification engine with JWT auth and BCrypt. A scheduler runs every midnight and sends email, SMS and promos through SendGrid and Twilio, based on each customer’s preferences.',
-    tags: ['Spring Boot', 'JWT', 'SendGrid', 'Twilio', 'MySQL'],
-    repo: gh('Notification-Facade-System'),
+      'Live face recognition and hand tracking in the browser. Webcam frames stream over a websocket to a Flask backend running dlib and MediaPipe, and you manage the people it knows with uploads, bulk import or snapshots.',
+    tags: ['React', 'Python', 'Flask', 'MediaPipe', 'MySQL', 'Docker'],
+    repo: gh('Face-Recognition'),
   },
 ]
 
